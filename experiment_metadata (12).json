@@ -1,0 +1,32 @@
+{
+    "dataset": "ai4i2020.csv",
+    "target": "Machine failure",
+    "selected_model": "Random Forest",
+    "selected_threshold": 0.25,
+    "threshold_selection_method": "Training-set out-of-fold predictions",
+    "minimum_failure_precision": 0.8,
+    "precision_constraint_met_on_oof": true,
+    "random_state": 42,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "number_of_samples": 10000,
+    "number_of_features": 9,
+    "feature_columns": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]",
+        "Temperature difference [K]",
+        "Mechanical power [W]",
+        "Wear torque interaction"
+    ],
+    "dataset_failure_rate": 0.0339,
+    "limitations": [
+        "AI4I 2020 is a synthetic predictive-maintenance dataset.",
+        "Test results are specific to this dataset and split.",
+        "Threshold selection is based on training-set OOF predictions.",
+        "Further validation on real industrial data is required."
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "threshold": 0.25,
+    "accuracy": 0.9895,
+    "precision_failure": 0.8507462686567164,
+    "recall_failure": 0.8382352941176471,
+    "f1_failure": 0.8444444444444444,
+    "roc_auc": 0.9730163804652295,
+    "average_precision": 0.8953855315964032,
+    "TN": 1922,
+    "FP": 10,
+    "FN": 11,
+    "TP": 57,
+    "selected_model": "Random Forest",
+    "threshold_selection_method": "Training-set out-of-fold predictions",
+    "minimum_precision_constraint": 0.8,
+    "precision_constraint_met_on_oof": true,
+    "test_size": 0.2,
+    "random_state": 42
+}
